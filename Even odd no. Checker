@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Even or Odd Checker</title>
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    margin-top: 50px;
+}
+
+input {
+    padding: 6px;
+    width: 200px;
+}
+
+button {
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+p {
+    font-size: 18px;
+    color: blue;
+}
+</style>
+
+</head>
+<body>
+
+    <h2>Even or Odd Number Checker</h2>
+
+    <input type="number" id="num" placeholder="Enter a number">
+    <br><br>
+    <button onclick="checkEvenOdd()">Check</button>
+
+    <p id="result"></p>
+
+    <script>
+        function checkEvenOdd() {
+            let number = document.getElementById("num").value;
+
+            if (number % 2 == 0) {
+                document.getElementById("result").innerHTML = "The number is EVEN";
+            } else {
+                document.getElementById("result").innerHTML = "The number is ODD";
+            }
+        }
+    </script>
+
+</body>
+</html>
